@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Melih! 👋
 
-<!--
-**melihhaydin/melihhaydin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a 3rd-year Electrical and Electronics Engineering student at Muğla Sıtkı Koçman University.
 
-Here are some ideas to get you started:
+## 🔍 About Me
+- 🎓 Studying Electrical and Electronics Engineering at Muğla Sıtkı Koçman University.
+- ⚡ Focusing on electrical circuits, electronic systems, programming and engineering applications.
+- 🏐 Volleyball player and team captain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Experience
+**Long-term Electrical-Electronics Intern, Festo** (Manisa)
+
+**Intern, Cenal Elektrik Üretim A.Ş.** (Summer 2026)
+
+Learned about power plant operation, generators, transformers, switchgear and protection systems, DCS/SCADA monitoring, and electrical testing and maintenance.
+
+## 🛠️ Skills & Tools
+- **Programming:** Python, MATLAB
+- **Electronics:** Circuit design, PCB design, Proteus
+- **Languages:** Turkish (native), English (B2)
+
+## 🚀 Projects
+- **[Single-Phase Autotransformer Analyzer](https://github.com/melihhaydin/single-phase-autotransformer):** A Python program that compares the efficiency and voltage regulation of two transformer connections (team course project).
+
+## 📫 How to reach me
+Email: m1e2lihh@gmail.com
